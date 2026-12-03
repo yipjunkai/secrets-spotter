@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/yipjunkai/secrets-spotter/compare/v1.3.0...v1.3.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **ci:** restore Rust lint and dependency audits ([f5403f4](https://github.com/yipjunkai/secrets-spotter/commit/f5403f4021fda0de463adf36b2cb9068a0237a29))
+
 ## [1.3.0](https://github.com/yipjunkai/secrets-spotter/compare/v1.2.0...v1.3.0) (2026-07-01)
 
 
