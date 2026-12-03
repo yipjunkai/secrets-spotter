@@ -251,10 +251,7 @@ impl SecretDetector {
                     }
                 }
                 let alnum_classes = has_upper as u8 + has_lower as u8 + has_digit as u8;
-                if alnum_classes < 2 {
-                    return true;
-                }
-                false
+                alnum_classes < 2
             }
             SecretKind::BearerToken => {
                 // Strip "Bearer " prefix to check just the token value
@@ -262,10 +259,7 @@ impl SecretDetector {
                     .strip_prefix("Bearer ")
                     .or_else(|| value.strip_prefix("bearer "))
                     .unwrap_or(value);
-                if Self::is_code_identifier(token) {
-                    return true;
-                }
-                false
+                Self::is_code_identifier(token)
             }
             _ => false,
         }
