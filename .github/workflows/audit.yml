@@ -59,7 +59,7 @@ jobs:
         # source on every run (~3 min of the old security-workflow wall clock).
         # Deliberately manual tool pin (no Dependabot ecosystem); the daily
         # cron exercises it, so a stale/broken pin is loud.
-        uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: cargo-audit@0.22.2
       - name: Audit the workspace lockfile
