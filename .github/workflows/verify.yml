@@ -83,7 +83,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Secret Scanning
-        uses: trufflesecurity/trufflehog@d232362a64a09a9e7d58267b8f5acef00ae90e23 # v3.100.0
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           extra_args: --results=verified,unknown
 
@@ -164,7 +164,7 @@ jobs:
       # The tool version is a deliberately manual pin (install-action tool
       # strings have no Dependabot ecosystem); exercised on every code PR.
       - name: Install wasm-pack
-        uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+        uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: wasm-pack@0.15.0
       - name: Build
